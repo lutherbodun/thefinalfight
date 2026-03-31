@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote Between Two People</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"><span>The Final Fight</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#home">Vote</a></li>
+            <li><a href="#livestream">Stream</a></li>
+            <!-- <li><a href="#bets">Bets</a></li> -->
+        </ul>
+
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+        <a href="https://www.twitch.tv/smoothopp" target="_blank"><button class="visit-btn2"><img src="images/smoothopp_GLD_-_HORIZONTAL.png"></button></a>
+        <a href="https://www.twitch.tv/kinggenallahdon" target="_blank"><button class="visit-btn"><img src="images/KingGenAllahDon - Omega.png"></button></a>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-container">
+            <h1>Vote for Your Favorite Person</h1>
+
+            <img src="images/FIGHT_CARD_ks.JPG" alt="Fight Card" class="img">
+            <button class="vote-button" id="SmoothButton"><img src="images/smoothopp_GLD_-_HORIZONTAL.png" alt="Vote for Person 1"/></button>
+            <button class="vote-button" id="KingButton"><img src="images/KingGenAllahDon - Omega.png" alt="Vote for Person 2"/></button>
+
+            <div class="results">
+                <h2>Results</h2>
+                <div class="bar-container">
+                    <div class="bar-segment Smooth" id="SmoothBar"></div>
+                    <div class="bar-segment King" id="KingBar"></div>
+                </div>
+                <div id="SmoothVotes">Smooth: 0 votes</div>
+                <div id="KingVotes">King: 0 votes</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Button to trigger the popup -->
+    <button class="popup-button" onclick="togglePopup()">DISCLAIMER!</button>
+
+    <!-- Popup menu -->
+    <div class="popup-menu" id="popupMenu">
+        <h1>Attention!</h1>
+        <p>There's a section on this website that will revoke your anonymous status. Please be aware. You can bet on this site, and anything over $10 will be a donation to The Final Fight. Your understanding is much appreciated!</p>
+        <button class="close-button" onclick="togglePopup()">Close</button>
+    </div>
+
+    <section id="livestream" class="livestream">
+        <h2 class="section-title"> Live Stream</h2>
+        <div id="twitch-embed"></div>
+    </section>
+
+    <!-- <section id="bets" class="bets">
+        <h2 class="section-title">Bets</h2>
+    </section> -->
+
+    <script src="https://embed.twitch.tv/embed/v1.js"></script> 
+    <script src="script.js"></script>
+
+</body>
+</html
